@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #081826;
+  --color-navy-900: #0D2438;
+  --color-navy-800: #16334D;
+  --color-navy-700: #234766;
+  --color-slate-ice: #EEF3F7;
+  --color-slate-mist: #F5F8FA;
+  --color-slate-line: #DCE4EC;
+  --color-slate-muted: #526577;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #0D2438;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.motif-plus-grid {
+  background-image:
+    linear-gradient(to right, rgba(13, 36, 56, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(13, 36, 56, 0.14) 1px, transparent 1px);
+  background-size: 36px 36px;
+}

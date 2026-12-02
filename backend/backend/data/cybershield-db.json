@@ -1,0 +1,442 @@
+{
+  "users": [
+    {
+      "id": "usr-a1512596-6c65-4975-b439-f18c5da25b01",
+      "name": "nidhi tiwari",
+      "email": "nidhitiwarisvce@gmail.com",
+      "passwordHash": "$2b$10$hX46qTNoJDAn956StOYHt.CYlY3sFYW04Unc5DMFgV9n3b.FDr5TS",
+      "role": "user",
+      "status": "active",
+      "createdAt": "2026-12-02T06:58:41.309Z",
+      "lastLoginAt": "2026-12-02T06:58:41.309Z"
+    }
+  ],
+  "scans": [
+    {
+      "id": "scn-ed6b9699-c7ad-4e1c-9115-564b4e043194",
+      "userId": "usr-a1512596-6c65-4975-b439-f18c5da25b01",
+      "userEmail": "nidhitiwarisvce@gmail.com",
+      "type": "url",
+      "targetPreview": "http://paypa1-security-login.account-verify.xyz/signin",
+      "riskScore": 86,
+      "verdict": "Critical Threat",
+      "summary": "Multiple critical phishing and impersonation indicators detected.",
+      "indicators": [
+        {
+          "id": "ind-plain-http",
+          "category": "Transport Encryption",
+          "label": "Unencrypted HTTP Transport",
+          "severity": "medium",
+          "weight": 18,
+          "explanation": "This URL transmits data without TLS encryption, exposing credentials and form submissions to interception."
+        },
+        {
+          "id": "ind-risky-tld",
+          "category": "Domain Profile",
+          "label": "High-Abuse Top-Level Domain (.xyz)",
+          "severity": "medium",
+          "weight": 20,
+          "explanation": "The .xyz extension exhibits elevated phishing registration rates compared with established institutional domains."
+        },
+        {
+          "id": "ind-cred-keywords",
+          "category": "Phishing Intent",
+          "label": "Credential & Verification Lures (login, signin, verify, account)",
+          "severity": "high",
+          "weight": 24,
+          "explanation": "Multiple account-verification and login-action terms appear in the URL path or subdomains."
+        },
+        {
+          "id": "ind-high-entropy",
+          "category": "Structural Entropy",
+          "label": "High Character Randomness (4.28 bits)",
+          "severity": "low",
+          "weight": 10,
+          "explanation": "High randomness in host or path strings often reflects automated campaign tracking tokens or generated phishing endpoints."
+        },
+        {
+          "id": "ind-dns-nxdomain",
+          "category": "Domain Infrastructure",
+          "label": "Domain Does Not Resolve via Public DNS",
+          "severity": "medium",
+          "weight": 14,
+          "explanation": "No active public DNS A/AAAA record was found; the domain may be newly taken down, mistyped, or inactive."
+        }
+      ],
+      "metadata": {
+        "normalizedUrl": "http://paypa1-security-login.account-verify.xyz/signin",
+        "protocol": "http:",
+        "hostname": "paypa1-security-login.account-verify.xyz",
+        "tld": "xyz",
+        "subdomainCount": 1,
+        "urlLength": 54,
+        "entropy": 4.28,
+        "dnsResolved": false,
+        "hasSpf": false,
+        "recommendations": [
+          "Do not enter passwords, card details, or one-time codes on this destination.",
+          "Visit the service directly by typing its known official domain in a fresh browser tab.",
+          "Submit this URL to CyberShield Scam Reports so other community members are warned."
+        ]
+      },
+      "createdAt": "2026-12-02T07:00:04.472Z"
+    },
+    {
+      "id": "scn-481c872e-8d02-4e4b-9455-8740f5eb0c96",
+      "userId": "usr-a1512596-6c65-4975-b439-f18c5da25b01",
+      "userEmail": "nidhitiwarisvce@gmail.com",
+      "type": "url",
+      "targetPreview": "https://www.nist.gov/cyberframework",
+      "riskScore": 0,
+      "verdict": "Safe",
+      "summary": "No structural phishing or obfuscation signals detected.",
+      "indicators": [
+        {
+          "id": "ind-clean-baseline",
+          "category": "Baseline Verification",
+          "label": "Standard HTTPS Structure & Clean Domain Profile",
+          "severity": "low",
+          "weight": 0,
+          "explanation": "No brand impersonation, obfuscation syntax, risky TLD, or credential-lure patterns were detected in this URL."
+        }
+      ],
+      "metadata": {
+        "normalizedUrl": "https://www.nist.gov/cyberframework",
+        "protocol": "https:",
+        "hostname": "www.nist.gov",
+        "tld": "gov",
+        "subdomainCount": 1,
+        "urlLength": 35,
+        "entropy": 4.06,
+        "dnsResolved": true,
+        "hasSpf": true,
+        "recommendations": [
+          "Maintain standard hygiene: confirm the padlock certificate and never reuse passwords."
+        ]
+      },
+      "createdAt": "2026-12-02T07:00:00.653Z"
+    },
+    {
+      "id": "scn-16ab4eac-90ad-4f2e-8512-01ff35f5a588",
+      "userId": "usr-a1512596-6c65-4975-b439-f18c5da25b01",
+      "userEmail": "nidhitiwarisvce@gmail.com",
+      "type": "url",
+      "targetPreview": "https://www.nist.gov/cyberframework",
+      "riskScore": 0,
+      "verdict": "Safe",
+      "summary": "No structural phishing or obfuscation signals detected.",
+      "indicators": [
+        {
+          "id": "ind-clean-baseline",
+          "category": "Baseline Verification",
+          "label": "Standard HTTPS Structure & Clean Domain Profile",
+          "severity": "low",
+          "weight": 0,
+          "explanation": "No brand impersonation, obfuscation syntax, risky TLD, or credential-lure patterns were detected in this URL."
+        }
+      ],
+      "metadata": {
+        "normalizedUrl": "https://www.nist.gov/cyberframework",
+        "protocol": "https:",
+        "hostname": "www.nist.gov",
+        "tld": "gov",
+        "subdomainCount": 1,
+        "urlLength": 35,
+        "entropy": 4.06,
+        "dnsResolved": true,
+        "hasSpf": true,
+        "recommendations": [
+          "Maintain standard hygiene: confirm the padlock certificate and never reuse passwords."
+        ]
+      },
+      "createdAt": "2026-12-02T06:59:41.128Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-seed-01",
+      "userId": "system-intel",
+      "reporterEmail": "intel@cybershield.org",
+      "reporterName": "CyberShield Threat Desk",
+      "category": "phishing_url",
+      "indicatorValue": "https://secure-verify-chase.account-update.xyz/login",
+      "description": "Credential-harvesting portal mimicking retail banking login with urgent KYC suspension warning.",
+      "severity": "critical",
+      "status": "verified",
+      "adminNotes": "Confirmed brand impersonation on newly observed .xyz domain.",
+      "reviewedBy": "Claire Bennett",
+      "publishedToFeed": true,
+      "createdAt": "2026-11-29T16:20:00.000Z",
+      "updatedAt": "2026-11-29T17:00:00.000Z"
+    },
+    {
+      "id": "rep-seed-02",
+      "userId": "system-intel",
+      "reporterEmail": "intel@cybershield.org",
+      "reporterName": "CyberShield Threat Desk",
+      "category": "sms_smishing",
+      "indicatorValue": "USPS: Package held at hub due to incomplete address. Confirm $0.35 fee at bit.ly/parcel-hold-92",
+      "description": "High-volume smishing campaign harvesting debit card numbers and billing addresses.",
+      "severity": "high",
+      "status": "verified",
+      "adminNotes": "Active carrier smishing wave verified across multiple regions.",
+      "reviewedBy": "James Robinson",
+      "publishedToFeed": true,
+      "createdAt": "2026-11-27T12:10:00.000Z",
+      "updatedAt": "2026-11-27T13:45:00.000Z"
+    },
+    {
+      "id": "rep-seed-03",
+      "userId": "system-intel",
+      "reporterEmail": "intel@cybershield.org",
+      "reporterName": "CyberShield Threat Desk",
+      "category": "malware_file",
+      "indicatorValue": "Remittance_Advice_2026.pdf.exe",
+      "description": "Double-extension Windows executable disguised as an accounts payable PDF statement.",
+      "severity": "critical",
+      "status": "verified",
+      "adminNotes": "PE executable magic header detected behind .pdf decoy filename.",
+      "reviewedBy": "David Morales",
+      "publishedToFeed": true,
+      "createdAt": "2026-11-22T08:40:00.000Z",
+      "updatedAt": "2026-11-22T09:15:00.000Z"
+    }
+  ],
+  "incidents": [],
+  "evidence": [],
+  "threatIntel": [
+    {
+      "id": "ioc-01",
+      "iocType": "domain",
+      "indicator": "account-update.xyz",
+      "threatFamily": "Retail Banking Credential Harvester",
+      "severity": "critical",
+      "confidence": 98,
+      "guidance": "Block outbound resolution at DNS firewall and warn users against KYC-themed SMS lures.",
+      "addedBy": "Claire Bennett",
+      "createdAt": "2026-11-29T17:05:00.000Z"
+    },
+    {
+      "id": "ioc-02",
+      "iocType": "pattern",
+      "indicator": "*.pdf.exe / *.docx.scr",
+      "threatFamily": "Double-Extension Invoice Loader",
+      "severity": "high",
+      "confidence": 95,
+      "guidance": "Quarantine inbound attachments matching double extensions with PE/script headers.",
+      "addedBy": "David Morales",
+      "createdAt": "2026-11-25T10:15:00.000Z"
+    },
+    {
+      "id": "ioc-03",
+      "iocType": "sender",
+      "indicator": "security-notice@gmail.com",
+      "threatFamily": "Webmail Brand Spoofing",
+      "severity": "high",
+      "confidence": 92,
+      "guidance": "Flag emails claiming banking or payment authority from consumer webmail providers.",
+      "addedBy": "Sophia Lin",
+      "createdAt": "2026-11-20T14:40:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf-0eafc718-67c0-4a24-9e4a-1be677bfb4c5",
+      "userId": "usr-a1512596-6c65-4975-b439-f18c5da25b01",
+      "title": "Welcome to CyberShield Protected Workspace",
+      "message": "You can now save scan reports, preserve suspicious artifacts in the Evidence Vault, and file security incidents.",
+      "category": "system",
+      "readBy": [],
+      "createdAt": "2026-12-02T06:58:41.309Z"
+    },
+    {
+      "id": "ntf-seed-01",
+      "userId": "all",
+      "title": "Active Smishing Campaign Advisory",
+      "message": "Analysts verified a surge in fake parcel redelivery SMS links targeting .xyz and shortened URLs. Inspect unknown links before tapping.",
+      "category": "threat_alert",
+      "readBy": [],
+      "createdAt": "2026-11-29T17:10:00.000Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-15fb0cf1-583c-46f2-9ef9-539f5217b961",
+      "createdAt": "2026-12-02T06:58:41.371Z",
+      "actorId": "usr-a1512596-6c65-4975-b439-f18c5da25b01",
+      "actorEmail": "nidhitiwarisvce@gmail.com",
+      "actorRole": "user",
+      "action": "USER_REGISTERED",
+      "targetType": "user",
+      "targetId": "usr-a1512596-6c65-4975-b439-f18c5da25b01",
+      "outcome": "success",
+      "details": "New registered user account created."
+    }
+  ],
+  "learningModules": [
+    {
+      "id": "lrn-01",
+      "slug": "spotting-lookalike-domains",
+      "title": "Anatomy of a Lookalike Phishing URL",
+      "track": "Link Verification",
+      "duration": "8 min",
+      "level": "Foundation",
+      "summary": "Learn how to read a URL from right to left to find the true owning domain before clicking.",
+      "keyTakeaways": [
+        "The true registered domain always sits immediately to the left of the first single slash.",
+        "Subdomains like \"paypal.com.verify-account.xyz\" belong to verify-account.xyz, not PayPal.",
+        "Check for Punycode (xn--) or character substitutions such as 1 for l or rn for m."
+      ],
+      "quizQuestion": "Which part of \"https://chase.login-security.account-verify.top/kyc\" actually controls the server?",
+      "quizOptions": [
+        "chase",
+        "login-security",
+        "account-verify.top",
+        "/kyc"
+      ],
+      "correctOptionIndex": 2,
+      "explanation": "Everything before \"account-verify.top\" is a subdomain created by the attacker who owns account-verify.top.",
+      "createdAt": "2026-11-15T09:00:00.000Z"
+    },
+    {
+      "id": "lrn-02",
+      "slug": "defeating-otp-urgency",
+      "title": "Neutralizing Urgent OTP & Bank Desk Calls",
+      "track": "Social Engineering",
+      "duration": "10 min",
+      "level": "Foundation",
+      "summary": "Understand why scammers manufacture 30-minute deadlines and how out-of-band callbacks protect your accounts.",
+      "keyTakeaways": [
+        "Legitimate fraud desks never ask you to read back an SMS one-time passcode.",
+        "Caller ID numbers can be spoofed to display your bank’s official support line.",
+        "Hang up and call the number printed on the back of your physical bank card."
+      ],
+      "quizQuestion": "A caller claiming to be your bank’s fraud team asks for your 6-digit SMS code to \"cancel a transfer.\" What should you do?",
+      "quizOptions": [
+        "Share the code quickly before the transfer clears",
+        "Hang up immediately and call the number on the back of your card",
+        "Reply STOP to the SMS message only",
+        "Click the verification link they text during the call"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "That 6-digit code is actually authorizing the attacker’s transfer or login. Ending the call and dialing a trusted number breaks the attack.",
+      "createdAt": "2026-11-12T11:00:00.000Z"
+    },
+    {
+      "id": "lrn-03",
+      "slug": "safe-attachment-triage",
+      "title": "Inspecting Unexpected Invoices & Archive Files",
+      "track": "Attachment Safety",
+      "duration": "12 min",
+      "level": "Intermediate",
+      "summary": "Recognize double-extension executables, HTML smuggling attachments, and malicious macro prompts.",
+      "keyTakeaways": [
+        "Always enable visible file extensions in Windows Explorer and macOS Finder.",
+        "Files ending in .html, .iso, .lnk, .vbs, or .pdf.exe can run scripts or harvest credentials.",
+        "Use CyberShield Safe File Intake to verify magic bytes and SHA-256 hashes before opening."
+      ],
+      "quizQuestion": "Why is an attachment named \"Supplier_Invoice.pdf.exe\" dangerous even if it shows a PDF icon?",
+      "quizOptions": [
+        "PDF files cannot contain invoices",
+        "Windows treats the final extension (.exe) as an executable program",
+        "It is simply a compressed PDF archive",
+        "Double extensions only affect mobile phones"
+      ],
+      "correctOptionIndex": 1,
+      "explanation": "The operating system executes based on the final extension (.exe), while attackers embed a PDF icon to fool quick visual checks.",
+      "createdAt": "2026-11-05T15:00:00.000Z"
+    }
+  ],
+  "advisories": [
+    {
+      "id": "adv-01",
+      "slug": "banking-otp-social-engineering-defense",
+      "title": "Recognizing Urgent Banking & OTP Impersonation Scams",
+      "category": "Phishing Defense",
+      "dateLabel": "December 2026",
+      "readTime": "5 min read",
+      "summary": "How fraud rings mimic bank security desks using spoofed caller IDs, urgent KYC deadlines, and lookalike login portals—and the three checks that neutralize them.",
+      "authorName": "Claire Bennett",
+      "authorRole": "Lead Threat Analyst",
+      "featured": true,
+      "createdAt": "2026-11-28T09:00:00.000Z",
+      "sections": [
+        {
+          "heading": "Establish a Verification Pause",
+          "body": "Social engineering relies on manufactured panic. Phrases demanding verification within 2 hours, threatening immediate account suspension, or requesting one-time passcodes over phone or messaging apps never originate from legitimate banking security teams.",
+          "checklist": [
+            "Never open login links received inside SMS, WhatsApp, or unsolicited emails.",
+            "Navigate directly by typing your bank domain manually or using your official mobile application.",
+            "Inspect domain spelling carefully for subtle character swaps such as rn instead of m or extra hyphens."
+          ]
+        },
+        {
+          "heading": "Inspect Domain Structure Before Signing In",
+          "body": "Attack campaigns frequently register lookalike domains on low-cost TLDs or place a trusted brand name inside a subdomain such as chase-verify.account-update.xyz. The actual owning domain always sits immediately before the first single slash.",
+          "checklist": [
+            "Paste unfamiliar links into the CyberShield URL Analyzer prior to clicking.",
+            "Verify whether the domain uses Punycode (xn--) or unexpected country-code extensions.",
+            "Enable hardware passkeys or app-based authenticators instead of SMS codes wherever available."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adv-02",
+      "slug": "invoice-attachment-macro-triage",
+      "title": "Safe Handling for Unexpected Invoice & Courier Attachments",
+      "category": "Malware Intake",
+      "dateLabel": "November 2026",
+      "readTime": "4 min read",
+      "summary": "Double-extension payloads, HTML smuggling wrappers, and macro-laced PDFs remain the primary delivery mechanism for credential stealers targeting small teams.",
+      "authorName": "David Morales",
+      "authorRole": "Malware Intake Specialist",
+      "featured": true,
+      "createdAt": "2026-11-18T11:30:00.000Z",
+      "sections": [
+        {
+          "heading": "Verify File Signatures Beyond the Icon",
+          "body": "Operating systems often hide known file extensions by default. A file appearing as Quarter4_Invoice.pdf may actually be Quarter4_Invoice.pdf.exe or an HTML redirect wrapper designed to harvest corporate credentials offline.",
+          "checklist": [
+            "Run unverified attachments through CyberShield Safe File Intake before opening locally.",
+            "Enable \"File name extensions\" visibility inside Windows Explorer and macOS Finder.",
+            "Treat password-protected ZIP archives from unknown senders as high-risk evasion attempts."
+          ]
+        },
+        {
+          "heading": "Disable Automatic Document Scripting",
+          "body": "Both PDF viewers and Office suites support embedded scripting and external launch actions. Keeping macros disabled by default blocks the vast majority of automated payload droppers.",
+          "checklist": [
+            "Never click \"Enable Content\" on downloaded spreadsheets or documents.",
+            "Confirm unexpected payment or courier invoices via a known phone number from past correspondence."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adv-03",
+      "slug": "executive-gift-card-wire-fraud",
+      "title": "Preventing Executive Impersonation & Payment Redirection",
+      "category": "Identity Protection",
+      "dateLabel": "November 2026",
+      "readTime": "6 min read",
+      "summary": "Attackers study public LinkedIn updates to spoof executives and vendors right before quarter-end closes. Learn how dual-channel verification prevents wire losses.",
+      "authorName": "Sophia Lin",
+      "authorRole": "Fraud Awareness Director",
+      "featured": true,
+      "createdAt": "2026-11-09T14:15:00.000Z",
+      "sections": [
+        {
+          "heading": "Audit Reply-To Headers and Display Names",
+          "body": "Display names can be set to any executive name while the underlying sender address uses a newly registered lookalike domain or free webmail provider. Always expand the full sender address before responding.",
+          "checklist": [
+            "Inspect both the From address and Reply-To header for external domain mismatches.",
+            "Require voice callback confirmation on a pre-recorded number for any bank routing change."
+          ]
+        }
+      ]
+    }
+  ],
+  "contacts": [],
+  "subscribers": []
+}
